@@ -1,5 +1,5 @@
 {
-  "units": "F",
+  "units": "C",
   "timeFormat": "12h",
   "idleResetSeconds": 60,
   "nightMode": {
@@ -66,14 +66,11 @@
     "currencies": ["EUR", "CNY", "JPY", "GBP", "SGD", "AUD"]
   },
   "cities": [
-    {
-      "id": "sunnyvale",
-      "name": "Sunnyvale",
-      "region": "CA",
-      "lat": 37.3688,
-      "lon": -122.0363,
-      "timezone": "America/Los_Angeles"
-    },
+    { "id": "hongkong", 
+      "name": "Hong Kong", 
+      "region": "HK", 
+      "lat": 22.3193, 
+      "lon": 114.1694, "timezone": "Asia/Hong_Kong" },
     {
       "id": "los-angeles",
       "name": "Los Angeles",
